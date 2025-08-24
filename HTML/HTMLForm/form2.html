@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML FORM 2</title>
+</head>
+<body>
+    <form action="../backend.html" method="post">
+
+        <div>
+<!--        for = For Using that email -->
+        <label for="email">Email</label>
+            <br>
+<!--       id = Unique Identify In That Form.It's Only Using That Email Element Type    -->
+            <input type="email" id="email" name="sarasi">
+        </div>
+
+
+        <div>
+      <br>
+        <label for="password">Password</label>
+            <br>
+            <input type="password" id="password">
+        </div>
+
+        <div>
+            <br>
+            <!--            <input type="reset" value="RESET">-->
+            <!--            <input type="submit" value="SUBMIT">-->
+
+            <button type="button">Click Me..!</button>
+            <!--            Collect Data and Gave According Places  -->
+            <button type="submit">SUBMIT</button>
+            <!--            Clear Format    -->
+            <button type="reset">RESET</button>
+        </div>
+
+        <div>
+            <!--        address     -->
+            <label for="address">Address</label>
+            <br>
+            <textarea id="address" rows="10" cols="50"></textarea>
+        </div>
+
+        <br>
+        <div>
+            <br>
+            <label for="program">Select Program</label>
+            <select id="program" name="program">
+                <optgroup label="Backend Div">
+                    <option>Java</option>
+                    <option>Python</option>
+                    <option>C</option>
+                    <option>C++</option>
+                    <option>C#</option>
+                </optgroup>
+
+                <optgroup label="Frontend Div">
+                <option>Java Script</option>
+                <option>React</option>
+                <option>HTML</option>
+                <option>CSS</option>
+                </optgroup>
+
+            </select>
+        </div>
+
+
+        <br>
+        <input type="radio"><label>Full Payment</label>
+        <input type="radio"><label>Monthly Payment</label>
+
+
+        <div>
+
+            <br>
+            <label>Select Gender</label>
+            <br>
+            <input type="radio" id="male" name="gender"><label for="male">Male</label>
+            <br>
+            <input type="radio" id="female" name="gender"><label for="female">Female</label>
+            <br>
+            <input type="radio" id="unknown" name="gender"><label for="unknown">Unknown</label>
+        </div>
+
+<!--        Data List   -->
+        <div>
+            <br>
+            <label for="browser">Choose your browser from the list:</label>
+            <input list="browsers" name="browser" id="browser">
+
+            <datalist id="browsers">
+                <option value="Edge">
+                <option value="Firefox">
+                <option value="Chrome">
+                <option value="Opera">
+                <option value="Safari">
+            </datalist>
+        </div>
+
+        <div>
+            <br>
+            <button type="submit">SUBMIT</button>
+            <button type="button">UPDATE</button>
+            <button type="button">DELETE</button>
+            <button type="reset">RESET</button>
+        </div>
+
+      </form>
+    </body>
+</html>
