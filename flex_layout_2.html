@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flex Layout 2</title>
+    <style>
+        section{
+            width: 1000px;
+            height: 500px;
+            background-color: yellow;
+            /*position: relative;*/
+
+            display: flex;
+            /*justify-content: start;!*default value*!*/
+            /*justify-content: center;!*horizentically center*!*/
+            /*justify-content: end;*/
+
+
+            /*align-items: center;!*vertically center*!*/
+            /*align-items: start;*/
+            /*align-items: end;*/
+
+        }
+
+        section>div{
+            width: 100px;
+            height: 100px;
+            position: absolute;
+            border: 2px solid crimson;
+            box-shadow: 30px 30px 10px gray;
+            background-color: pink;
+
+            /*align-self: start;*/
+            /*align-self: center;*/
+            /*align-self: end;*/
+
+
+            /*position: absolute;*/
+            /*top: 0;*/
+            /*left: 0;*/
+            /*right: 0;*/
+            /*bottom: 0;*/
+            /*margin: auto;*/
+
+        }
+
+        section > div:first-child{
+            left: 20px;
+        }
+
+        section > div:nth-child(2){
+            left: 47%;
+        }
+
+        section>div:nth-child(3){
+            align-self: center;
+            left: 35% ;
+        }
+
+        section>div:nth-child(4){
+            align-self: end;
+            left: 25%;
+        }
+
+        section > div:nth-child(5){
+            align-self: center;
+            left: 15%;
+        }
+
+        section > div:last-child{
+            align-self: center;
+            left: 59%;
+        }
+    </style>
+</head>
+<body>
+<section>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+</section>
+</body>
+</html>
