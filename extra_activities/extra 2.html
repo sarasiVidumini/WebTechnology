@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Transition Extra</title>
+    <style>
+        div{
+            width: 100px;
+            height: 100px;
+            background: hotpink;
+            border-radius: 100%;
+            border: 5px solid crimson;
+            left: 0;
+            right: 0;
+            top: 0;
+            bottom: 0;
+            margin: auto;
+            transition-duration: 5s;
+
+            position: absolute;
+        }
+
+        div:hover{
+            width: 500px;
+            height: 500px;
+            border-radius: 100%;
+            transform: rotate(360deg);
+            opacity: 0%;
+            border-left: 20px dotted crimson;
+            border-right: 20px dotted crimson;
+            border-top: 20px dotted crimson;
+            border-bottom: 20px dotted crimson;
+            /*transition-duration: 3000ms;*/
+        }
+    </style>
+</head>
+<body>
+<div></div>
+</body>
+</html>

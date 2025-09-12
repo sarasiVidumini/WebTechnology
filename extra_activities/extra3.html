@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piano Tiles</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+        .piano {
+            display: flex;
+            flex-direction: row;
+            border: 2px solid #333;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        .key {
+            width: 60px;
+            height: 200px;
+            border: 1px solid #333;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+        .white {
+            background-color: #fff;
+        }
+        .white:active {
+            background: linear-gradient(to bottom, #fff, #ccc);
+        }
+        .black {
+            width: 40px;
+            height: 120px;
+            background-color: #000;
+            margin: 0 -20px;
+            position: relative;
+            z-index: 1;
+        }
+        .black:active {
+            background: linear-gradient(to bottom, #000, #666);
+        }
+    </style>
+</head>
+<body>
+
+<div class="piano">
+    <div class="key white"></div>
+    <div class="key black"></div>
+    <div class="key white"></div>
+    <div class="key black"></div>
+    <div class="key white"></div>
+    <div class="key white"></div>
+    <div class="key black"></div>
+    <div class="key white"></div>
+    <div class="key black"></div>
+    <div class="key white"></div>
+    <div class="key black"></div>
+    <div class="key white"></div>
+</div>
+</body>
+</html>

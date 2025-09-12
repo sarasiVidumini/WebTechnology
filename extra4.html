@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Transition Practise</title>
+    <style>
+
+        section{
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            margin: auto;
+            position: absolute;
+            width: fit-content;
+        }
+        div{
+            width: 50px;
+            height: 50px;
+            background:linear-gradient(to right , blue , red );
+            /*border: 3px solid black;*/
+            background-blend-mode: darken;
+            transition-duration: 3000ms;
+            /*transition-delay: 5s;*/
+            position: relative;
+            margin-top: 30px;
+            left: -10px;
+            border-top-right-radius:20% ;
+            border-bottom-right-radius:20% ;
+
+            cursor: pointer;
+
+            
+        }
+
+        /*div:first-child{*/
+        /*    margin-top: 30px;*/
+        /*}*/
+
+        /*div:nth-child(2){*/
+        /*    margin-top: 30px;*/
+        /*}*/
+
+
+        div:hover{
+            width: 80px;
+            background: tan;
+            margin-left: 100px;
+
+        }
+
+        span{
+            margin-top: 20px;
+            margin-left: -75px;
+        }
+
+
+
+
+
+    </style>
+</head>
+<body>
+<section>
+    <div>
+        <span>Menu One</span>
+        <img src="user.png" width="20" height="20" >
+
+    </div>
+    <div>
+        <span>Menu Two</span>
+        <img src="fast-delivery.png" width="20" height="20">
+    </div>
+    <div>
+        <span>Menu Three</span>
+        <img src="world.png" width="20" height="20">
+    </div>
+    <div>
+        <span>Menu Four</span>
+        <img src="layers.png" width="20" height="20">
+    </div>
+    <div>
+        <span>Menu Five</span>
+        <img src="shopping.png" width="20" height="20">
+    </div>
+</section>
+</body>
+</html>

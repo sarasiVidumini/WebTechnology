@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Z-INDEX</title>
+    <style>
+        section{
+            width: 800px;
+            height: 500px;
+            border: 5px solid yellowgreen;
+            position: relative;
+        }
+        section>div:first-child{
+            width: 100px;
+            height: 100px;
+            background: lightblue;
+            border: 5px solid darkred;
+            position: absolute;
+            z-index: 2;
+        }
+        section>div:nth-child(2) {
+            width: 200px;
+            height: 200px;
+            background: yellow;
+            border: 5px solid darkred;
+            position: absolute;
+            z-index: 1;
+        }
+        section>div:nth-child(3) {
+            width: 300px;
+            height: 300px;
+            background: crimson;
+            border: 5px solid darkred;
+            position: absolute;
+        }
+
+    </style>
+</head>
+<body>
+<section>
+<div></div>
+<div></div>
+<div></div>
+</section>
+</body>
+</html>
